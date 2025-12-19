@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_save"
+        android:icon="@android:drawable/ic_menu_save"
+        android:title="保存"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_more"
+        android:icon="@drawable/ic_more_vert"
+        android:title="更多"
+        app:showAsAction="always">
+        <menu>
+            <item
+                android:id="@+id/action_load_sample"
+                android:title="加载示例题目" />
+            <item
+                android:id="@+id/action_preview"
+                android:title="预览Markdown" />
+            <item
+                android:id="@+id/action_export"
+                android:title="导出PDF" />
+            <item
+                android:id="@+id/action_share"
+                android:title="分享" />
+        </menu>
+    </item>
+
+</menu>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="60dp"
+    android:viewportWidth="80"
+    android:viewportHeight="60">
+    <!-- 平行四边形 ABCD -->
+    <path
+        android:pathData="M15,50 L30,10 L65,10 L50,50 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#333333"
+        android:fillColor="@android:color/transparent" />
+    <!-- 对角线 BE -->
+    <path
+        android:pathData="M30,10 L32.5,50"
+        android:strokeWidth="1"
+        android:strokeColor="#1976D2"
+        android:strokeLineCap="round" />
+    <!-- 对角线 DF -->
+    <path
+        android:pathData="M65,10 L47.5,50"
+        android:strokeWidth="1"
+        android:strokeColor="#1976D2"
+        android:strokeLineCap="round" />
+    <!-- 中点 E -->
+    <path
+        android:pathData="M22.5,30 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0"
+        android:fillColor="#E53935" />
+    <!-- 中点 F -->
+    <path
+        android:pathData="M57.5,30 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0"
+        android:fillColor="#E53935" />
+</vector>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">智学宝</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_bag">我的书包</string>
+    <string name="nav_question">我的题库</string>
+    <string name="nav_ocean">题海</string>
+    <string name="nav_paper_lib">试卷库</string>
+    
+    <!-- Common -->
+    <string name="add">添加</string>
+    <string name="delete">删除</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确认</string>
+    <string name="search">搜索</string>
+    
+    <!-- Bag -->
+    <string name="add_paper">添加试卷</string>
+    <string name="add_wrong_book">添加错题本</string>
+    <string name="empty_bag">暂无试卷\n点击右下角添加</string>
+    
+    <!-- Question -->
+    <string name="create_folder">创建收藏夹</string>
+    <string name="photo_import">拍照导入</string>
+    <string name="album_import">相册导入</string>
+    <string name="empty_question">暂无题目\n点击右下角导入</string>
+    
+    <!-- Camera -->
+    <string name="capture">拍照</string>
+    <string name="back">返回</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="70dp"
+    android:viewportWidth="80"
+    android:viewportHeight="70">
+    <!-- 三角形 ABC -->
+    <path
+        android:pathData="M40,5 L10,65 L70,65 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#333333"
+        android:fillColor="@android:color/transparent" />
+    <!-- 中线 AD -->
+    <path
+        android:pathData="M40,5 L40,65"
+        android:strokeWidth="1"
+        android:strokeColor="#333333"
+        android:strokeLineCap="round" />
+    <!-- 顶点标注 A -->
+    <path
+        android:pathData="M36,2 L38,5 L40,2"
+        android:strokeWidth="0"
+        android:fillColor="@android:color/transparent" />
+    <!-- 直角标记 -->
+    <path
+        android:pathData="M40,58 L47,58 L47,65"
+        android:strokeWidth="1"
+        android:strokeColor="#333333"
+        android:fillColor="@android:color/transparent" />
+</vector>

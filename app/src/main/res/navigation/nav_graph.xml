@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/bagFragment">
+
+    <fragment
+        android:id="@+id/bagFragment"
+        android:name="com.example.studyapp.presentation.bag.BagFragment"
+        android:label="我的书包" />
+
+    <fragment
+        android:id="@+id/questionFragment"
+        android:name="com.example.studyapp.presentation.question.QuestionFragment"
+        android:label="我的题库">
+        <action
+            android:id="@+id/action_question_to_camera"
+            app:destination="@id/cameraFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/oceanFragment"
+        android:name="com.example.studyapp.presentation.ocean.OceanFragment"
+        android:label="题海" />
+
+    <fragment
+        android:id="@+id/paperLibFragment"
+        android:name="com.example.studyapp.presentation.paperlib.PaperLibFragment"
+        android:label="试卷库" />
+
+    <fragment
+        android:id="@+id/cameraFragment"
+        android:name="com.example.studyapp.presentation.camera.CameraFragment"
+        android:label="拍照导入">
+        <action
+            android:id="@+id/action_camera_to_split_result"
+            app:destination="@id/splitResultFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/splitResultFragment"
+        android:name="com.example.studyapp.presentation.camera.SplitResultFragment"
+        android:label="识别结果" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.studyapp.presentation.settings.SettingsFragment"
+        android:label="设置" />
+
+</navigation>
